@@ -1,4 +1,4 @@
-<img alt="Header image" src="https://www.channelports.co.uk/wp-content/uploads/2020/06/GettyImages-612499184.png" height="400" align="right">
+<img alt="Header image" src="https://www.channelports.co.uk/wp-content/uploads/2020/06/GettyImages-612499184.png" height="420" align="right">
 
 Welcome to the CustomsPro API Documentation.
 
